@@ -1,0 +1,38 @@
+ body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #050505; /* أسود عميق */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-container {
+    position: absolute;
+    bottom: 20%;
+    text-align: center;
+    pointer-events: none; /* عشان ما يغطيش على الـ canvas */
+}
+
+.glow-text {
+    color: #ffb6c1;
+    font-size: 3.5rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    /* تأثير النيون واللمعة */
+    text-shadow: 0 0 10px #ff6b9d, 0 0 20px #ff6b9d, 0 0 40px #ff1493;
+    animation: pulse 2s infinite alternate;
+}
+
+.name {
+    font-size: 4.5rem;
+    font-weight: bold;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); opacity: 0.8; }
+    to { transform: scale(1.05); opacity: 1; }
+}
